@@ -69,6 +69,18 @@ entries = []
 counters = {"song": 0, "story": 0}
 prefix = {"song": "s", "story": "t"}
 
+# Bat dau dem tu id lon nhat da co, tranh trung id giua bai cu va bai moi
+for e in old:
+    cat = e.get("category", "song")
+    eid = str(e.get("id", ""))
+    if cat not in counters:
+        continue
+    for p in (prefix[cat], ""):
+        if p and eid.startswith(p) and eid[len(p):].isdigit():
+            counters[cat] = max(counters[cat], int(eid[len(p):]))
+        elif not p and eid.isdigit():
+            counters[cat] = max(counters[cat], int(eid))
+
 for folder, category in (("songs", "song"), ("stories", "story")):
     d = os.path.join(root, folder)
     files = sorted(f for f in os.listdir(d) if f.lower().endswith(".mp3"))

@@ -151,16 +151,29 @@ def main():
             entry["tags"] = tags
         added.append(name)
 
-    # danh so id cho muc moi
-    counters = {"song": 0, "story": 0}
+    # danh so id cho muc moi - tranh trung voi id da co
+    def max_id_num(category, prefixes):
+        best = 0
+        for e in data:
+            if e.get("category", "song") != category:
+                continue
+            eid = str(e.get("id", ""))
+            for p in prefixes:
+                if eid.startswith(p) and eid[len(p):].isdigit():
+                    best = max(best, int(eid[len(p):]))
+                elif p == "" and eid.isdigit():
+                    best = max(best, int(eid))
+        return best
+
+    next_num = {"song": max_id_num("song", ["s"]), "story": max_id_num("story", ["", "t"])}
     prefix = {"song": "s", "story": "t"}
     for e in data:
         cat = e.get("category", "song")
-        if cat not in counters:
+        if cat not in next_num:
             cat = "song"
         if not e.get("id"):
-            counters[cat] += 1
-            e["id"] = f"{prefix[cat]}{counters[cat]:02d}"
+            next_num[cat] += 1
+            e["id"] = f"{prefix[cat]}{next_num[cat]:02d}"
 
     with open(index_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
