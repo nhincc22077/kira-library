@@ -63,5 +63,185 @@
     "category": "story",
     "age": "3-6",
     "path": "stories/su-tich-con-cu-meo.mp3"
+  },
+  {
+    "id": "s01",
+    "name": "Tìm Em Remix",
+    "tags": [
+      "Bảo Anh"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/tim-em-remix.mp3"
+  },
+  {
+    "id": "s02",
+    "name": "Teeth",
+    "tags": [
+      "5 Seconds of Summer"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/teeth.mp3"
+  },
+  {
+    "id": "s03",
+    "name": "Judas",
+    "tags": [
+      "Lady Gaga"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/judas.mp3"
+  },
+  {
+    "id": "s04",
+    "name": "Animals",
+    "tags": [
+      "Maroon 5"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/animals.mp3"
+  },
+  {
+    "id": "s05",
+    "name": "On The Floor",
+    "tags": [
+      "Jennifer Lopez"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/on-the-floor.mp3"
+  },
+  {
+    "id": "s06",
+    "name": "Tokyo Drift",
+    "tags": [
+      "Teriyaki Boyz"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/tokyo-drift.mp3"
+  },
+  {
+    "id": "s07",
+    "name": "Tháng Tư Là Lời Nói Dối Của Em",
+    "tags": [
+      "Hà Anh Tuấn"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/thang-tu-la-loi-noi-doi-cua-em.mp3"
+  },
+  {
+    "id": "s08",
+    "name": "Cooook Pardon",
+    "tags": [
+      "LVBEL"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/cooook-pardon.mp3"
+  },
+  {
+    "id": "s09",
+    "name": "Vũ Trụ Có Anh",
+    "tags": [
+      "Phương Mỹ Chi"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/vu-tru-co-anh.mp3"
+  },
+  {
+    "id": "s10",
+    "name": "Thiên Ý Remix",
+    "tags": [
+      "nhạc remix"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/thien-y-remix.mp3"
+  },
+  {
+    "id": "s11",
+    "name": "Nhạc Phim Đại Chiến Người Khổng Lồ",
+    "tags": [
+      "Attack On Titan"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/nhac-phim-dai-chien-nguoi-khong-lo.mp3"
+  },
+  {
+    "id": "s12",
+    "name": "Rằng Em Mãi Ở Bên",
+    "tags": [
+      "Bích Phương"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/rang-em-mai-o-ben.mp3"
+  },
+  {
+    "id": "s13",
+    "name": "Die If You Don't Love Me",
+    "tags": [
+      "Dakooka"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/die-if-you-don-t-love-me.mp3"
+  },
+  {
+    "id": "s14",
+    "name": "Phép Màu",
+    "tags": [
+      "Đàn Cá Gỗ"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/phep-mau.mp3"
+  },
+  {
+    "id": "s15",
+    "name": "Tinh Vệ",
+    "tags": [
+      "Nhất Khỏa Lang Tinh"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/tinh-ve.mp3"
+  },
+  {
+    "id": "s16",
+    "name": "Lạc Trôi",
+    "tags": [
+      "Sơn Tùng"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/lac-troi.mp3"
+  },
+  {
+    "id": "s17",
+    "name": "Trú Mưa",
+    "tags": [
+      "HKT"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/tru-mua.mp3"
+  },
+  {
+    "id": "s18",
+    "name": "Bang Bang Bang",
+    "tags": [
+      "BIGBANG"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/bang-bang-bang.mp3"
   }
 ]
