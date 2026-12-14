@@ -22,7 +22,7 @@
     ],
     "category": "radio",
     "age": "",
-    "path": "http://stream.zenolive.com/ueychbrzv9duv"
+    "path": "https://stream.zeno.fm/ueychbrzv9duv"
   },
   {
     "id": "r03",
@@ -74,7 +74,7 @@
     ],
     "category": "radio",
     "age": "",
-    "path": "https://rfienvietnamien64k.ice.infomaniak.ch/rfienvietnamien-64.mp3"
+    "path": "http://rfivietnamien96k.ice.infomaniak.ch/rfivietnamien-96k.mp3"
   },
   {
     "id": "s01",
@@ -332,5 +332,102 @@
     "category": "radio",
     "age": "",
     "path": "http://replaynewsve.ice.infomaniak.ch/replaynewsve-128.mp3"
+  },
+  {
+    "id": "r08",
+    "name": "Quán Café nhạc Việt",
+    "tags": [
+      "café",
+      "quán cafe",
+      "nhạc việt nhẹ",
+      "acoustic"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "http://listen.57fm.com/lscafe"
+  },
+  {
+    "id": "r09",
+    "name": "Little Saigon Radio",
+    "tags": [
+      "little saigon",
+      "sài gòn",
+      "hải ngoại"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "https://stream.zeno.fm/kxynzu2qe7duv"
+  },
+  {
+    "id": "r10",
+    "name": "RVA Vietnamese",
+    "tags": [
+      "rva",
+      "tin hải ngoại",
+      "radio việt nam"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "https://livestream.rvasia.org:8443/Vietnamese.mp3"
+  },
+  {
+    "id": "r11",
+    "name": "Saigon Houston AM900",
+    "tags": [
+      "houston",
+      "saigon houston",
+      "cộng đồng"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "http://142.4.215.82:8070/stream?type=http&nocache=151"
+  },
+  {
+    "id": "r12",
+    "name": "TNT Atlanta Radio",
+    "tags": [
+      "tnt",
+      "atlanta",
+      "nhạc việt"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "https://cast4.servcast.net/proxy/longpham2/stream"
+  },
+  {
+    "id": "r13",
+    "name": "VIET RADIO 1560",
+    "tags": [
+      "viet radio",
+      "1560",
+      "talkshow"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "http://71.4.56.20/3rdout/radio.hou.std2/icecast.audio"
+  },
+  {
+    "id": "r14",
+    "name": "Viet Washington DC",
+    "tags": [
+      "washington",
+      "viet washington",
+      "cộng đồng"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "http://varadio.serverroom.net:7968/"
+  },
+  {
+    "id": "r15",
+    "name": "Vietnamese National People",
+    "tags": [
+      "thời sự",
+      "tin tức",
+      "người việt"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "http://c13.radioboss.fm:8127/stream"
   }
 ]
