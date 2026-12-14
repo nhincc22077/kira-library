@@ -117,6 +117,9 @@ radios = sum(1 for e in entries if e.get("category") == "radio")
 print(f"index.json: {len(entries)} muc ({songs} bai hat, {stories} truyen, {radios} dai)")
 PY
 
+# Cap nhat lai cac file danh sach dai radio (radio/*/danh-sach.md)
+python3 radio/tao-danh-sach.py
+
 if [ -d .git ]; then
   git add -A
   if git diff --cached --quiet; then
