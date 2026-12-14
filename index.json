@@ -1,31 +1,28 @@
 [
   {
     "id": "r01",
-    "name": "FM Hà Nội 90 MHz",
+    "name": "Hà Nội Community Radio",
     "tags": [
-      "fm",
       "hà nội",
-      "90",
       "hanoi",
-      "fm90"
+      "cộng đồng",
+      "fm"
     ],
     "category": "radio",
     "age": "",
-    "path": "http://14.162.146.90:8000/HANOI90"
+    "path": "https://ha-noi-community-radio.radiocult.fm/stream"
   },
   {
     "id": "r02",
-    "name": "FM Hà Nội 96 MHz",
+    "name": "Bolsa Radio nhạc Việt",
     "tags": [
-      "fm",
-      "hà nội",
-      "96",
-      "hanoi",
-      "fm96"
+      "bolsa",
+      "nhạc việt",
+      "hải ngoại"
     ],
     "category": "radio",
     "age": "",
-    "path": "http://222.252.21.96:8000/HANOI96"
+    "path": "http://stream.zenolive.com/ueychbrzv9duv"
   },
   {
     "id": "r03",
@@ -323,5 +320,17 @@
     "category": "story",
     "age": "3-6",
     "path": "stories/su-tich-con-cu-meo.mp3"
+  },
+  {
+    "id": "r07",
+    "name": "REPLAY NEWS Tiếng Việt",
+    "tags": [
+      "tin tức",
+      "thời sự",
+      "news"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "https://replaynewsvi.ice.infomaniak.ch/replaynewsve-128.mp3"
   }
 ]
