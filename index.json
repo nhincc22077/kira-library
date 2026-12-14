@@ -1,5 +1,85 @@
 [
   {
+    "id": "r01",
+    "name": "FM Hà Nội 90 MHz",
+    "tags": [
+      "fm",
+      "hà nội",
+      "90",
+      "hanoi",
+      "fm90"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "http://14.162.146.90:8000/HANOI90"
+  },
+  {
+    "id": "r02",
+    "name": "FM Hà Nội 96 MHz",
+    "tags": [
+      "fm",
+      "hà nội",
+      "96",
+      "hanoi",
+      "fm96"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "http://222.252.21.96:8000/HANOI96"
+  },
+  {
+    "id": "r03",
+    "name": "Cherry Radio nhạc trữ tình",
+    "tags": [
+      "cherry",
+      "nhạc trữ tình",
+      "bolero",
+      "tình ca"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "https://a11.asurahosting.com:6750/radio.mp3"
+  },
+  {
+    "id": "r04",
+    "name": "KC Radio Asia 80s 90s",
+    "tags": [
+      "kc",
+      "asia",
+      "80s",
+      "90s",
+      "nhạc xưa"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "https://kcradio.asia/stream/80s90s"
+  },
+  {
+    "id": "r05",
+    "name": "99.8 Radio",
+    "tags": [
+      "99.8",
+      "998",
+      "radio âm nhạc"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "https://stream.zeno.fm/jxniabwipmhtv"
+  },
+  {
+    "id": "r06",
+    "name": "RFI Tiếng Việt",
+    "tags": [
+      "rfi",
+      "tin tức",
+      "thời sự",
+      "thế giới"
+    ],
+    "category": "radio",
+    "age": "",
+    "path": "https://rfienvietnamien64k.ice.infomaniak.ch/rfienvietnamien-64.mp3"
+  },
+  {
     "id": "s01",
     "name": "Chúng Ta Không Thuộc Về Nhau",
     "tags": [
@@ -22,6 +102,106 @@
     "path": "songs/NoiNayCoAnh.mp3"
   },
   {
+    "id": "s07",
+    "name": "Animals",
+    "tags": [
+      "Maroon 5"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/animals.mp3"
+  },
+  {
+    "id": "s21",
+    "name": "Bang Bang Bang",
+    "tags": [
+      "BIGBANG"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/bang-bang-bang.mp3"
+  },
+  {
+    "id": "s11",
+    "name": "Cooook Pardon",
+    "tags": [
+      "LVBEL"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/cooook-pardon.mp3"
+  },
+  {
+    "id": "s16",
+    "name": "Die If You Don't Love Me",
+    "tags": [
+      "Dakooka"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/die-if-you-don-t-love-me.mp3"
+  },
+  {
+    "id": "s06",
+    "name": "Judas",
+    "tags": [
+      "Lady Gaga"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/judas.mp3"
+  },
+  {
+    "id": "s19",
+    "name": "Lạc Trôi",
+    "tags": [
+      "Sơn Tùng"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/lac-troi.mp3"
+  },
+  {
+    "id": "s14",
+    "name": "Nhạc Phim Đại Chiến Người Khổng Lồ",
+    "tags": [
+      "Attack On Titan"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/nhac-phim-dai-chien-nguoi-khong-lo.mp3"
+  },
+  {
+    "id": "s08",
+    "name": "On The Floor",
+    "tags": [
+      "Jennifer Lopez"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/on-the-floor.mp3"
+  },
+  {
+    "id": "s17",
+    "name": "Phép Màu",
+    "tags": [
+      "Đàn Cá Gỗ"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/phep-mau.mp3"
+  },
+  {
+    "id": "s15",
+    "name": "Rằng Em Mãi Ở Bên",
+    "tags": [
+      "Bích Phương"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/rang-em-mai-o-ben.mp3"
+  },
+  {
     "id": "s03",
     "name": "Tây Du Ký",
     "tags": [
@@ -31,6 +211,86 @@
     "category": "song",
     "age": "10+",
     "path": "songs/tayduky.mp3"
+  },
+  {
+    "id": "s05",
+    "name": "Teeth",
+    "tags": [
+      "5 Seconds of Summer"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/teeth.mp3"
+  },
+  {
+    "id": "s10",
+    "name": "Tháng Tư Là Lời Nói Dối Của Em",
+    "tags": [
+      "Hà Anh Tuấn"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/thang-tu-la-loi-noi-doi-cua-em.mp3"
+  },
+  {
+    "id": "s13",
+    "name": "Thiên Ý Remix",
+    "tags": [
+      "nhạc remix"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/thien-y-remix.mp3"
+  },
+  {
+    "id": "s04",
+    "name": "Tìm Em Remix",
+    "tags": [
+      "Bảo Anh"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/tim-em-remix.mp3"
+  },
+  {
+    "id": "s18",
+    "name": "Tinh Vệ",
+    "tags": [
+      "Nhất Khỏa Lang Tinh"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/tinh-ve.mp3"
+  },
+  {
+    "id": "s09",
+    "name": "Tokyo Drift",
+    "tags": [
+      "Teriyaki Boyz"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/tokyo-drift.mp3"
+  },
+  {
+    "id": "s20",
+    "name": "Trú Mưa",
+    "tags": [
+      "HKT"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/tru-mua.mp3"
+  },
+  {
+    "id": "s12",
+    "name": "Vũ Trụ Có Anh",
+    "tags": [
+      "Phương Mỹ Chi"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/vu-tru-co-anh.mp3"
   },
   {
     "id": "001",
@@ -63,185 +323,5 @@
     "category": "story",
     "age": "3-6",
     "path": "stories/su-tich-con-cu-meo.mp3"
-  },
-  {
-    "id": "s04",
-    "name": "Tìm Em Remix",
-    "tags": [
-      "Bảo Anh"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/tim-em-remix.mp3"
-  },
-  {
-    "id": "s05",
-    "name": "Teeth",
-    "tags": [
-      "5 Seconds of Summer"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/teeth.mp3"
-  },
-  {
-    "id": "s06",
-    "name": "Judas",
-    "tags": [
-      "Lady Gaga"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/judas.mp3"
-  },
-  {
-    "id": "s07",
-    "name": "Animals",
-    "tags": [
-      "Maroon 5"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/animals.mp3"
-  },
-  {
-    "id": "s08",
-    "name": "On The Floor",
-    "tags": [
-      "Jennifer Lopez"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/on-the-floor.mp3"
-  },
-  {
-    "id": "s09",
-    "name": "Tokyo Drift",
-    "tags": [
-      "Teriyaki Boyz"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/tokyo-drift.mp3"
-  },
-  {
-    "id": "s10",
-    "name": "Tháng Tư Là Lời Nói Dối Của Em",
-    "tags": [
-      "Hà Anh Tuấn"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/thang-tu-la-loi-noi-doi-cua-em.mp3"
-  },
-  {
-    "id": "s11",
-    "name": "Cooook Pardon",
-    "tags": [
-      "LVBEL"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/cooook-pardon.mp3"
-  },
-  {
-    "id": "s12",
-    "name": "Vũ Trụ Có Anh",
-    "tags": [
-      "Phương Mỹ Chi"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/vu-tru-co-anh.mp3"
-  },
-  {
-    "id": "s13",
-    "name": "Thiên Ý Remix",
-    "tags": [
-      "nhạc remix"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/thien-y-remix.mp3"
-  },
-  {
-    "id": "s14",
-    "name": "Nhạc Phim Đại Chiến Người Khổng Lồ",
-    "tags": [
-      "Attack On Titan"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/nhac-phim-dai-chien-nguoi-khong-lo.mp3"
-  },
-  {
-    "id": "s15",
-    "name": "Rằng Em Mãi Ở Bên",
-    "tags": [
-      "Bích Phương"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/rang-em-mai-o-ben.mp3"
-  },
-  {
-    "id": "s16",
-    "name": "Die If You Don't Love Me",
-    "tags": [
-      "Dakooka"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/die-if-you-don-t-love-me.mp3"
-  },
-  {
-    "id": "s17",
-    "name": "Phép Màu",
-    "tags": [
-      "Đàn Cá Gỗ"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/phep-mau.mp3"
-  },
-  {
-    "id": "s18",
-    "name": "Tinh Vệ",
-    "tags": [
-      "Nhất Khỏa Lang Tinh"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/tinh-ve.mp3"
-  },
-  {
-    "id": "s19",
-    "name": "Lạc Trôi",
-    "tags": [
-      "Sơn Tùng"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/lac-troi.mp3"
-  },
-  {
-    "id": "s20",
-    "name": "Trú Mưa",
-    "tags": [
-      "HKT"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/tru-mua.mp3"
-  },
-  {
-    "id": "s21",
-    "name": "Bang Bang Bang",
-    "tags": [
-      "BIGBANG"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/bang-bang-bang.mp3"
   }
 ]

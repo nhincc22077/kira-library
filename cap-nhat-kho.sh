@@ -65,7 +65,10 @@ def tags_of(name):
     words = [w for w in re.split(r"[^0-9A-Za-zÀ-ỹ]+", name) if len(w) > 2]
     return words[:3]
 
-entries = []
+# Giu nguyen cac dai radio (khong nam trong songs/ hay stories/, nen neu
+# khong chep lai thi moi lan cap nhat kho se xoa mat dai)
+entries = [e for e in old
+           if isinstance(e, dict) and e.get("category") == "radio"]
 counters = {"song": 0, "story": 0}
 prefix = {"song": "s", "story": "t"}
 
@@ -110,7 +113,8 @@ with open(index_path, "w", encoding="utf-8") as f:
 
 songs = sum(1 for e in entries if e["category"] == "song")
 stories = sum(1 for e in entries if e["category"] == "story")
-print(f"index.json: {len(entries)} muc ({songs} bai hat, {stories} truyen)")
+radios = sum(1 for e in entries if e.get("category") == "radio")
+print(f"index.json: {len(entries)} muc ({songs} bai hat, {stories} truyen, {radios} dai)")
 PY
 
 if [ -d .git ]; then
