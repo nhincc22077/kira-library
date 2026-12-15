@@ -265,9 +265,11 @@
   },
   {
     "id": "s04",
-    "name": "Tìm Em Remix",
+    "name": "Tìm Em (Remix)",
     "tags": [
-      "Bảo Anh"
+      "remix",
+      "vinahouse",
+      "tìm em"
     ],
     "category": "song",
     "age": "",
@@ -489,5 +491,414 @@
     ],
     "age": "",
     "path": "http://c13.radioboss.fm:8127/stream"
+  },
+  {
+    "id": "s22",
+    "name": "Sơn Tùng M-TP - Lạc Trôi",
+    "tags": [
+      "sơn tùng",
+      "mtp",
+      "lạc trôi"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-lac-troi.mp3"
+  },
+  {
+    "id": "s23",
+    "name": "Sơn Tùng M-TP - Nơi Này Có Anh",
+    "tags": [
+      "sơn tùng",
+      "mtp",
+      "nơi này có anh"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-noi-nay-co-anh.mp3"
+  },
+  {
+    "id": "s24",
+    "name": "Sơn Tùng M-TP - Chạy Ngay Đi",
+    "tags": [
+      "sơn tùng",
+      "mtp",
+      "chạy ngay đi"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-chay-ngay-di.mp3"
+  },
+  {
+    "id": "s25",
+    "name": "Sơn Tùng M-TP - Hãy Trao Cho Anh",
+    "tags": [
+      "sơn tùng",
+      "mtp",
+      "hãy trao cho anh"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-hay-trao-cho-anh.mp3"
+  },
+  {
+    "id": "s26",
+    "name": "Sơn Tùng M-TP - Em Của Ngày Hôm Qua",
+    "tags": [
+      "sơn tùng",
+      "mtp",
+      "em của ngày hôm qua"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-em-cua-ngay-hom-qua.mp3"
+  },
+  {
+    "id": "s27",
+    "name": "Sơn Tùng M-TP - Chúng Ta Không Thuộc Về Nhau",
+    "tags": [
+      "sơn tùng",
+      "mtp"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-chung-ta-khong-thuoc-ve-nhau.mp3"
+  },
+  {
+    "id": "s28",
+    "name": "Sơn Tùng M-TP - Buông Đôi Tay Nhau Ra",
+    "tags": [
+      "sơn tùng",
+      "mtp"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-buong-doi-tay-nhau-ra.mp3"
+  },
+  {
+    "id": "s29",
+    "name": "Sơn Tùng M-TP - Âm Thầm Bên Em",
+    "tags": [
+      "sơn tùng",
+      "mtp"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-am-tham-ben-em.mp3"
+  },
+  {
+    "id": "s30",
+    "name": "Sơn Tùng M-TP - Thái Bình Mồ Hôi Rơi",
+    "tags": [
+      "sơn tùng",
+      "mtp"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-thai-binh-mo-hoi-roi.mp3"
+  },
+  {
+    "id": "s31",
+    "name": "Sơn Tùng M-TP - Cơn Mưa Ngang Qua",
+    "tags": [
+      "sơn tùng",
+      "mtp"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-con-mua-ngang-qua.mp3"
+  },
+  {
+    "id": "s32",
+    "name": "Sơn Tùng M-TP - Remember Me",
+    "tags": [
+      "sơn tùng",
+      "mtp",
+      "remember me"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-remember-me.mp3"
+  },
+  {
+    "id": "s33",
+    "name": "Sơn Tùng M-TP - Come My Way",
+    "tags": [
+      "sơn tùng",
+      "mtp",
+      "come my way"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-come-my-way.mp3"
+  },
+  {
+    "id": "s34",
+    "name": "Sơn Tùng M-TP - Ma Chérie",
+    "tags": [
+      "sơn tùng",
+      "mtp",
+      "ma chérie"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-ma-cherie.mp3"
+  },
+  {
+    "id": "s35",
+    "name": "Sơn Tùng M-TP - Nắng Ấm Xa Dần",
+    "tags": [
+      "sơn tùng",
+      "mtp"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-nang-am-xa-dan.mp3"
+  },
+  {
+    "id": "s36",
+    "name": "Sơn Tùng M-TP - Khuôn Mặt Đáng Thương",
+    "tags": [
+      "sơn tùng",
+      "mtp"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-khuon-mat-dang-thuong.mp3"
+  },
+  {
+    "id": "s37",
+    "name": "Sơn Tùng M-TP - Muộn Rồi Mà Sao Còn",
+    "tags": [
+      "sơn tùng",
+      "mtp"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-tung-m-tp-muon-roi-ma-sao-con.mp3"
+  },
+  {
+    "id": "s38",
+    "name": "J97 - Hồng Nhan",
+    "tags": [
+      "j97",
+      "jack",
+      "hồng nhan"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/j97-hong-nhan.mp3"
+  },
+  {
+    "id": "s39",
+    "name": "J97 - Bạc Phận",
+    "tags": [
+      "j97",
+      "jack",
+      "bạc phận"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/j97-bac-phan.mp3"
+  },
+  {
+    "id": "s40",
+    "name": "J97 - Sóng Gió",
+    "tags": [
+      "j97",
+      "jack",
+      "sóng gió"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/j97-song-gio.mp3"
+  },
+  {
+    "id": "s41",
+    "name": "J97 - Em Gì Ơi",
+    "tags": [
+      "j97",
+      "jack",
+      "em gì ơi"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/j97-em-gi-oi.mp3"
+  },
+  {
+    "id": "s42",
+    "name": "J97 - Đom Đóm",
+    "tags": [
+      "j97",
+      "jack",
+      "đom đóm"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/j97-dom-dom.mp3"
+  },
+  {
+    "id": "s43",
+    "name": "J97 - Là 1 Thằng Con Trai",
+    "tags": [
+      "j97",
+      "jack"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/j97-la-1-thang-con-trai.mp3"
+  },
+  {
+    "id": "s44",
+    "name": "J97 - Về Bên Anh",
+    "tags": [
+      "j97",
+      "jack"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/j97-ve-ben-anh.mp3"
+  },
+  {
+    "id": "s45",
+    "name": "J97 - Thương Em",
+    "tags": [
+      "j97",
+      "jack",
+      "thương em"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/j97-thuong-em.mp3"
+  },
+  {
+    "id": "s46",
+    "name": "Hà Anh Tuấn - Tháng Tư Là Lời Nói Dối Của Em",
+    "tags": [
+      "hà anh tuấn",
+      "ballad",
+      "tháng tư"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/ha-anh-tuan-thang-tu-la-loi-noi-doi-cua-em.mp3"
+  },
+  {
+    "id": "s47",
+    "name": "Rằng Em Mãi Ở Bên (Remix)",
+    "tags": [
+      "remix",
+      "vinahouse",
+      "hychun"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/rang-em-mai-o-ben-remix.mp3"
+  },
+  {
+    "id": "s48",
+    "name": "Mashup Trả Cho Anh x Vở Kịch Của Em (Remix)",
+    "tags": [
+      "remix",
+      "mashup",
+      "vinahouse"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/mashup-tra-cho-anh-x-vo-kich-cua-em-remix.mp3"
+  },
+  {
+    "id": "s49",
+    "name": "Khát Vọng Tuổi Trẻ (Remix)",
+    "tags": [
+      "remix",
+      "vinahouse",
+      "khát vọng"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/khat-vong-tuoi-tre-remix.mp3"
+  },
+  {
+    "id": "s50",
+    "name": "CHANGG - Hướng Dương",
+    "tags": [
+      "changg",
+      "hướng dương",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/changg-huong-duong.mp3"
+  },
+  {
+    "id": "s51",
+    "name": "Buitruonglinh - Đường Tôi Chở Em Về",
+    "tags": [
+      "buitruonglinh",
+      "đường tôi chở em về",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/buitruonglinh-duong-toi-cho-em-ve.mp3"
+  },
+  {
+    "id": "s52",
+    "name": "Phan Mạnh Quỳnh - Có Chàng Trai Viết Lên Cây",
+    "tags": [
+      "phan mạnh quỳnh",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/phan-manh-quynh-co-chang-trai-viet-len-cay.mp3"
+  },
+  {
+    "id": "s53",
+    "name": "AURORA - Runaway",
+    "tags": [
+      "aurora",
+      "runaway",
+      "english"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/aurora-runaway.mp3"
+  },
+  {
+    "id": "s54",
+    "name": "Fall Out Boy - Centuries",
+    "tags": [
+      "fall out boy",
+      "english",
+      "rock"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/fall-out-boy-centuries.mp3"
+  },
+  {
+    "id": "s55",
+    "name": "Ai Higuchi - Akuma no Ko",
+    "tags": [
+      "anime",
+      "attack on titan",
+      "english"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/ai-higuchi-akuma-no-ko.mp3"
+  },
+  {
+    "id": "s56",
+    "name": "Jennifer Lopez - On The Floor",
+    "tags": [
+      "jennifer lopez",
+      "english",
+      "dance"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/jennifer-lopez-on-the-floor.mp3"
   }
 ]
