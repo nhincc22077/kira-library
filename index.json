@@ -101,28 +101,6 @@
     "path": "http://rfivietnamien96k.ice.infomaniak.ch/rfivietnamien-96k.mp3"
   },
   {
-    "id": "s01",
-    "name": "Chúng Ta Không Thuộc Về Nhau",
-    "tags": [
-      "Son Tung",
-      "nhac"
-    ],
-    "category": "song",
-    "age": "18+",
-    "path": "songs/ChungTaKhongThuocVeNhau.mp3"
-  },
-  {
-    "id": "s02",
-    "name": "Nơi này có Anh",
-    "tags": [
-      "Son Tung",
-      "nhac"
-    ],
-    "category": "song",
-    "age": "18+",
-    "path": "songs/NoiNayCoAnh.mp3"
-  },
-  {
     "id": "s07",
     "name": "Animals",
     "tags": [
@@ -173,16 +151,6 @@
     "path": "songs/judas.mp3"
   },
   {
-    "id": "s19",
-    "name": "Lạc Trôi",
-    "tags": [
-      "Sơn Tùng"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/lac-troi.mp3"
-  },
-  {
     "id": "s14",
     "name": "Nhạc Phim Đại Chiến Người Khổng Lồ",
     "tags": [
@@ -193,16 +161,6 @@
     "path": "songs/nhac-phim-dai-chien-nguoi-khong-lo.mp3"
   },
   {
-    "id": "s08",
-    "name": "On The Floor",
-    "tags": [
-      "Jennifer Lopez"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/on-the-floor.mp3"
-  },
-  {
     "id": "s17",
     "name": "Phép Màu",
     "tags": [
@@ -211,16 +169,6 @@
     "category": "song",
     "age": "",
     "path": "songs/phep-mau.mp3"
-  },
-  {
-    "id": "s15",
-    "name": "Rằng Em Mãi Ở Bên",
-    "tags": [
-      "Bích Phương"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/rang-em-mai-o-ben.mp3"
   },
   {
     "id": "s03",
@@ -242,16 +190,6 @@
     "category": "song",
     "age": "",
     "path": "songs/teeth.mp3"
-  },
-  {
-    "id": "s10",
-    "name": "Tháng Tư Là Lời Nói Dối Của Em",
-    "tags": [
-      "Hà Anh Tuấn"
-    ],
-    "category": "song",
-    "age": "",
-    "path": "songs/thang-tu-la-loi-noi-doi-cua-em.mp3"
   },
   {
     "id": "s13",
