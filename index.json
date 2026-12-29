@@ -1071,5 +1071,244 @@
     "category": "song",
     "age": "",
     "path": "songs/james-brown-sex-machine.mp3"
+  },
+  {
+    "id": "s77",
+    "name": "Nguyễn Thành Đạt - Thiệp Hồng Sai Tên (Remix)",
+    "tags": [
+      "remix",
+      "thiệp hồng sai tên",
+      "vinahouse"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/nguyen-thanh-dat-thiep-hong-sai-ten-remix.mp3"
+  },
+  {
+    "id": "s78",
+    "name": "Tăng Duy Tân x T.R.I x Phong Max - 05 (Không Phai)",
+    "tags": [
+      "tăng duy tân",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/tang-duy-tan-x-t-r-i-x-phong-max-05-khong-phai.mp3"
+  },
+  {
+    "id": "s79",
+    "name": "Xesi x Masew - Túy Âm",
+    "tags": [
+      "túy âm",
+      "masew",
+      "xesi",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/xesi-x-masew-tuy-am.mp3"
+  },
+  {
+    "id": "s80",
+    "name": "TIA - Ai Đưa Em Về",
+    "tags": [
+      "tia",
+      "ai đưa em về",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/tia-ai-dua-em-ve.mp3"
+  },
+  {
+    "id": "s81",
+    "name": "Ngô Lan Hương - Có Công Mài Sắc",
+    "tags": [
+      "ngô lan hương",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/ngo-lan-huong-co-cong-mai-sac.mp3"
+  },
+  {
+    "id": "s82",
+    "name": "Nguyễn Đình Vũ - Dối Lừa (Remix)",
+    "tags": [
+      "remix",
+      "dối lừa",
+      "nguyễn đình vũ"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/nguyen-dinh-vu-doi-lua-remix.mp3"
+  },
+  {
+    "id": "s83",
+    "name": "Cố Giang Tình (Remix)",
+    "tags": [
+      "remix",
+      "cố giang tình",
+      "vinahouse"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/co-giang-tinh-remix.mp3"
+  },
+  {
+    "id": "s84",
+    "name": "Suzie x DR.A - Vô Duyên (Remix)",
+    "tags": [
+      "remix",
+      "vô duyên",
+      "vinahouse"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/suzie-x-dr-a-vo-duyen-remix.mp3"
+  },
+  {
+    "id": "s85",
+    "name": "JustaTee x Phương Ly - Crazy Man",
+    "tags": [
+      "justatee",
+      "phương ly",
+      "crazy man",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/justatee-x-phuong-ly-crazy-man.mp3"
+  },
+  {
+    "id": "s86",
+    "name": "Hồ Quang Hiếu - Không Cảm Xúc",
+    "tags": [
+      "hồ quang hiếu",
+      "không cảm xúc",
+      "ballad"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/ho-quang-hieu-khong-cam-xuc.mp3"
+  },
+  {
+    "id": "s87",
+    "name": "Nguyễn Hữu Kha - Nắng Dưới Chân Mây (Ver 2)",
+    "tags": [
+      "remix",
+      "nắng dưới chân mây"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/nguyen-huu-kha-nang-duoi-chan-may-ver-2.mp3"
+  },
+  {
+    "id": "s88",
+    "name": "Trúc Xinh (Remix)",
+    "tags": [
+      "remix",
+      "trúc xinh",
+      "vinahouse"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/truc-xinh-remix.mp3"
+  },
+  {
+    "id": "s89",
+    "name": "Thái Học - Thương Lấy Phận Mình (Remix)",
+    "tags": [
+      "remix",
+      "thương lấy phận mình",
+      "vinahouse"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/thai-hoc-thuong-lay-phan-minh-remix.mp3"
+  },
+  {
+    "id": "s90",
+    "name": "Huy Vạc - Chạnh Lòng Thương Cô 2 (Remix)",
+    "tags": [
+      "remix",
+      "chạnh lòng thương cô",
+      "vinahouse"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/huy-vac-chanh-long-thuong-co-2-remix.mp3"
+  },
+  {
+    "id": "s91",
+    "name": "Sơn Thuỷ Trùng Mây x Thuỷ Chung (Remix)",
+    "tags": [
+      "remix",
+      "sơn thuỷ trùng mây",
+      "vinahouse"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/son-thuy-trung-may-x-thuy-chung-remix.mp3"
+  },
+  {
+    "id": "s92",
+    "name": "Phan Mạnh Quỳnh - Vợ Người Ta",
+    "tags": [
+      "phan mạnh quỳnh",
+      "vợ người ta",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/phan-manh-quynh-vo-nguoi-ta.mp3"
+  },
+  {
+    "id": "s93",
+    "name": "Dương Domic - Mất Kết Nối",
+    "tags": [
+      "dương domic",
+      "mất kết nối",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/duong-domic-mat-ket-noi.mp3"
+  },
+  {
+    "id": "s94",
+    "name": "Tăng Duy Tân - Bên Trên Tầng Lầu",
+    "tags": [
+      "tăng duy tân",
+      "bên trên tầng lầu",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/tang-duy-tan-ben-tren-tang-lau.mp3"
+  },
+  {
+    "id": "s95",
+    "name": "Viết Tiếp Câu Chuyện Hòa Bình (Remix)",
+    "tags": [
+      "remix",
+      "viết tiếp câu chuyện hòa bình"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/viet-tiep-cau-chuyen-hoa-binh-remix.mp3"
+  },
+  {
+    "id": "s96",
+    "name": "J97 (Jack) x Ness - Người Dưng (Remix)",
+    "tags": [
+      "j97",
+      "jack",
+      "người dưng",
+      "remix"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/j97-jack-x-ness-nguoi-dung-remix.mp3"
   }
 ]
