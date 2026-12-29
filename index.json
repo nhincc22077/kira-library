@@ -1310,5 +1310,138 @@
     "category": "song",
     "age": "",
     "path": "songs/j97-jack-x-ness-nguoi-dung-remix.mp3"
+  },
+  {
+    "id": "s97",
+    "name": "Kasber - Mashup Từ Cửu Môn Hồi Ức x Mạc Vấn Quy Kỳ x Thanh Tị (Remix)",
+    "tags": [
+      "remix",
+      "mashup",
+      "kasber",
+      "nhạc trung"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/kasber-mashup-tu-cuu-mon-hoi-uc-x-mac-van-quy-ky-x-thanh-ti-remix.mp3"
+  },
+  {
+    "id": "s98",
+    "name": "DJ Tùng Xèng - Chú Voi Con Ở Bản Đôn (Remix)",
+    "tags": [
+      "remix",
+      "chú voi con ở bản đôn",
+      "vinahouse"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/dj-tung-xeng-chu-voi-con-o-ban-don-remix.mp3"
+  },
+  {
+    "id": "s99",
+    "name": "Kasber - Xích Linh (Remix)",
+    "tags": [
+      "remix",
+      "xích linh",
+      "kasber",
+      "nhạc trung"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/kasber-xich-linh-remix.mp3"
+  },
+  {
+    "id": "s100",
+    "name": "Fay x CM1X x Insolent - Yêu Làm Chi",
+    "tags": [
+      "yêu làm chi",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/fay-x-cm1x-x-insolent-yeu-lam-chi.mp3"
+  },
+  {
+    "id": "s101",
+    "name": "Kim Grace - Attack On Titan x Skyfall (Remix)",
+    "tags": [
+      "remix",
+      "attack on titan",
+      "skyfall"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/kim-grace-attack-on-titan-x-skyfall-remix.mp3"
+  },
+  {
+    "id": "s102",
+    "name": "Kasber - Quan Sơn Tửu (Remix)",
+    "tags": [
+      "remix",
+      "quan sơn tửu",
+      "kasber",
+      "nhạc trung"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/kasber-quan-son-tuu-remix.mp3"
+  },
+  {
+    "id": "s103",
+    "name": "Draynz - Die If You Don't Love Me x Sát Tử Mân Côi (Mashup)",
+    "tags": [
+      "remix",
+      "mashup",
+      "die if you don't love me"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/draynz-die-if-you-don-t-love-me-x-sat-tu-man-coi-mashup.mp3"
+  },
+  {
+    "id": "s104",
+    "name": "揽佬 SKAI ISYOURGOD - 八方来财·因果",
+    "tags": [
+      "rap",
+      "nhạc trung",
+      "八方来财"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/skai-isyourgod.mp3"
+  },
+  {
+    "id": "s105",
+    "name": "Hoàng Thùy Linh - Kẻ Cắp Gặp Bà Già",
+    "tags": [
+      "hoàng thùy linh",
+      "kẻ cắp gặp bà già",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/hoang-thuy-linh-ke-cap-gap-ba-gia.mp3"
+  },
+  {
+    "id": "s106",
+    "name": "NAMDUC - Tuyệt Sắc",
+    "tags": [
+      "tuyệt sắc",
+      "vpop"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/namduc-tuyet-sac.mp3"
+  },
+  {
+    "id": "s107",
+    "name": "Lil Wuyn, 16 BrT, 16 Typh - TOKYO Cypher",
+    "tags": [
+      "rap",
+      "việt rap",
+      "tokyo cypher"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/lil-wuyn-16-brt-16-typh-tokyo-cypher.mp3"
   }
 ]
