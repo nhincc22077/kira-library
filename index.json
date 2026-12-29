@@ -838,5 +838,238 @@
     "category": "song",
     "age": "",
     "path": "songs/jennifer-lopez-on-the-floor.mp3"
+  },
+  {
+    "id": "s57",
+    "name": "KORDHELL - Murder In My Mind",
+    "tags": [
+      "phonk",
+      "kordhell",
+      "drift"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/kordhell-murder-in-my-mind.mp3"
+  },
+  {
+    "id": "s58",
+    "name": "INTERWORLD - METAMORPHOSIS",
+    "tags": [
+      "phonk",
+      "interworld",
+      "drift"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/interworld-metamorphosis.mp3"
+  },
+  {
+    "id": "s59",
+    "name": "Dxrk - RAVE",
+    "tags": [
+      "phonk",
+      "dxrk",
+      "rave"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/dxrk-rave.mp3"
+  },
+  {
+    "id": "s60",
+    "name": "Hensonn - Sahara",
+    "tags": [
+      "phonk",
+      "hensonn",
+      "sahara"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/hensonn-sahara.mp3"
+  },
+  {
+    "id": "s61",
+    "name": "VØJ & Narvent - Memory Reboot",
+    "tags": [
+      "phonk",
+      "memory reboot",
+      "night"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/v-j-narvent-memory-reboot.mp3"
+  },
+  {
+    "id": "s62",
+    "name": "Mr.Kitty - After Dark",
+    "tags": [
+      "phonk",
+      "after dark",
+      "synthwave"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/mr-kitty-after-dark.mp3"
+  },
+  {
+    "id": "s63",
+    "name": "PlayaPhonk - Phonky Town",
+    "tags": [
+      "phonk",
+      "phonky town"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/playaphonk-phonky-town.mp3"
+  },
+  {
+    "id": "s64",
+    "name": "KSLV Noh - Override",
+    "tags": [
+      "phonk",
+      "kslv",
+      "override"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/kslv-noh-override.mp3"
+  },
+  {
+    "id": "s65",
+    "name": "MoonDeity - NEON BLADE",
+    "tags": [
+      "phonk",
+      "neon blade",
+      "drift"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/moondeity-neon-blade.mp3"
+  },
+  {
+    "id": "s66",
+    "name": "Ghostface Playa - Why Not",
+    "tags": [
+      "phonk",
+      "why not"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/ghostface-playa-why-not.mp3"
+  },
+  {
+    "id": "s67",
+    "name": "Pharmacist - North Memphis",
+    "tags": [
+      "phonk",
+      "memphis"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/pharmacist-north-memphis.mp3"
+  },
+  {
+    "id": "s68",
+    "name": "SXMPRA - COWBELL WARRIOR!",
+    "tags": [
+      "phonk",
+      "cowbell"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/sxmpra-cowbell-warrior.mp3"
+  },
+  {
+    "id": "s69",
+    "name": "Bruno Mars - Uptown Funk",
+    "tags": [
+      "funk",
+      "uptown funk",
+      "bruno mars"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/bruno-mars-uptown-funk.mp3"
+  },
+  {
+    "id": "s70",
+    "name": "Daft Punk - Get Lucky",
+    "tags": [
+      "funk",
+      "get lucky",
+      "daft punk"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/daft-punk-get-lucky.mp3"
+  },
+  {
+    "id": "s71",
+    "name": "Wild Cherry - Play That Funky Music",
+    "tags": [
+      "funk",
+      "disco",
+      "funky"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/wild-cherry-play-that-funky-music.mp3"
+  },
+  {
+    "id": "s72",
+    "name": "Kool & The Gang - Jungle Boogie",
+    "tags": [
+      "funk",
+      "jungle boogie"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/kool-the-gang-jungle-boogie.mp3"
+  },
+  {
+    "id": "s73",
+    "name": "Earth, Wind & Fire - September",
+    "tags": [
+      "funk",
+      "disco",
+      "september"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/earth-wind-fire-september.mp3"
+  },
+  {
+    "id": "s74",
+    "name": "Rick James - Super Freak",
+    "tags": [
+      "funk",
+      "super freak"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/rick-james-super-freak.mp3"
+  },
+  {
+    "id": "s75",
+    "name": "Chic - Le Freak",
+    "tags": [
+      "funk",
+      "disco",
+      "le freak"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/chic-le-freak.mp3"
+  },
+  {
+    "id": "s76",
+    "name": "James Brown - Sex Machine",
+    "tags": [
+      "funk",
+      "james brown"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/james-brown-sex-machine.mp3"
   }
 ]
