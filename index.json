@@ -1443,5 +1443,148 @@
     "category": "song",
     "age": "",
     "path": "songs/lil-wuyn-16-brt-16-typh-tokyo-cypher.mp3"
+  },
+  {
+    "id": "s108",
+    "name": "Ân ngờ ft. Suzie MK - Nghe Kể Năm 90s",
+    "tags": [
+      "vpop",
+      "nghe kể năm 90s",
+      "ân ngờ"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/an-ngo-ft-suzie-mk-nghe-ke-nam-90s.mp3"
+  },
+  {
+    "id": "s109",
+    "name": "TheFatRat - Monody (feat. Laura Brehm)",
+    "tags": [
+      "edm",
+      "monody",
+      "thefatrat"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/thefatrat-monody-feat-laura-brehm.mp3"
+  },
+  {
+    "id": "s110",
+    "name": "Vicetone - Nevada (ft. Cozi Zuehlsdorff)",
+    "tags": [
+      "edm",
+      "nevada",
+      "vicetone"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/vicetone-nevada-ft-cozi-zuehlsdorff.mp3"
+  },
+  {
+    "id": "s111",
+    "name": "Avicii - Waiting For Love",
+    "tags": [
+      "edm",
+      "avicii",
+      "waiting for love"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/avicii-waiting-for-love.mp3"
+  },
+  {
+    "id": "s112",
+    "name": "Alan Walker - Faded",
+    "tags": [
+      "edm",
+      "faded",
+      "alan walker"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/alan-walker-faded.mp3"
+  },
+  {
+    "id": "s113",
+    "name": "Modern Talking - Cheri Cheri Lady",
+    "tags": [
+      "80s",
+      "cheri cheri lady",
+      "modern talking"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/modern-talking-cheri-cheri-lady.mp3"
+  },
+  {
+    "id": "s114",
+    "name": "Post Malone, Swae Lee - Sunflower",
+    "tags": [
+      "english",
+      "sunflower",
+      "post malone"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/post-malone-swae-lee-sunflower.mp3"
+  },
+  {
+    "id": "s115",
+    "name": "HOAPROX, NICK STRAND & MIO - With You (Ngẫu Hứng)",
+    "tags": [
+      "vpop",
+      "with you",
+      "ngẫu hứng"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/hoaprox-nick-strand-mio-with-you-ngau-hung.mp3"
+  },
+  {
+    "id": "s116",
+    "name": "Marshmello - Alone",
+    "tags": [
+      "edm",
+      "alone",
+      "marshmello"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/marshmello-alone.mp3"
+  },
+  {
+    "id": "s117",
+    "name": "DTAP - Made In Vietnam (ft. Thanh Hoa, Trúc Nhân, Phương Mỹ Chi)",
+    "tags": [
+      "vpop",
+      "made in vietnam"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/dtap-made-in-vietnam-ft-thanh-hoa-truc-nhan-phuong-my-chi.mp3"
+  },
+  {
+    "id": "s118",
+    "name": "Alan Walker - The Spectre",
+    "tags": [
+      "edm",
+      "the spectre",
+      "alan walker"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/alan-walker-the-spectre.mp3"
+  },
+  {
+    "id": "s119",
+    "name": "Attack on Titan OST - Vogel im Käfig 2",
+    "tags": [
+      "anime",
+      "attack on titan",
+      "ost"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/attack-on-titan-ost-vogel-im-kafig-2.mp3"
   }
 ]
