@@ -1586,5 +1586,114 @@
     "category": "song",
     "age": "",
     "path": "songs/attack-on-titan-ost-vogel-im-kafig-2.mp3"
+  },
+  {
+    "id": "s120",
+    "name": "Remember Our Summer (NKO Remix)",
+    "tags": [
+      "edm",
+      "remix",
+      "remember our summer",
+      "tiktok"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/remember-our-summer-nko-remix.mp3"
+  },
+  {
+    "id": "s121",
+    "name": "TheFatRat - Fly Away (feat. Anjulie)",
+    "tags": [
+      "edm",
+      "fly away",
+      "thefatrat"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/thefatrat-fly-away-feat-anjulie.mp3"
+  },
+  {
+    "id": "s122",
+    "name": "Masew x Khoi Vu - Ái Nộ",
+    "tags": [
+      "vpop",
+      "ái nộ",
+      "masew"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/masew-x-khoi-vu-ai-no.mp3"
+  },
+  {
+    "id": "s123",
+    "name": "Yuni Boo - Bạn Tình Ơi (Eric T-J Remix)",
+    "tags": [
+      "edm",
+      "remix",
+      "bạn tình ơi"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/yuni-boo-ban-tinh-oi-eric-t-j-remix.mp3"
+  },
+  {
+    "id": "s124",
+    "name": "tienanh109, HDN & MC K3 - X-COOL!",
+    "tags": [
+      "edit audio",
+      "tiktok",
+      "x-cool"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/tienanh109-hdn-mc-k3-x-cool.mp3"
+  },
+  {
+    "id": "s125",
+    "name": "why mona - Wannabe (speed up)",
+    "tags": [
+      "english",
+      "speed up",
+      "wannabe"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/why-mona-wannabe-speed-up.mp3"
+  },
+  {
+    "id": "s126",
+    "name": "imase - NIGHT DANCER",
+    "tags": [
+      "jpop",
+      "night dancer",
+      "imase"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/imase-night-dancer.mp3"
+  },
+  {
+    "id": "s127",
+    "name": "OneRepublic - Counting Stars",
+    "tags": [
+      "english",
+      "counting stars",
+      "onerepublic"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/onerepublic-counting-stars.mp3"
+  },
+  {
+    "id": "s128",
+    "name": "Michita ft. Ami - Cry For Me",
+    "tags": [
+      "jpop",
+      "cry for me",
+      "michita"
+    ],
+    "category": "song",
+    "age": "",
+    "path": "songs/michita-ft-ami-cry-for-me.mp3"
   }
 ]
